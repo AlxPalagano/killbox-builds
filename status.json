@@ -1,8 +1,8 @@
 {
  "format": 1,
- "updated": "2026-12-31T22:20:27Z",
+ "updated": "2026-12-31T22:31:27Z",
  "next": {
-  "version": "v0.22.1",
+  "version": "v0.22.2",
   "name": "Brick by Brick",
   "steps": [
    {
@@ -22,8 +22,8 @@
     "name": "Upload"
    }
   ],
-  "step": 4,
-  "since": "2026-12-31T22:20:27Z"
+  "step": 3,
+  "since": "2026-12-31T22:31:27Z"
  },
  "now": [
   "Blowing up the castle's bridges",
