@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-31T22:31:31Z",
+ "updated": "2026-12-31T22:40:04Z",
  "next": {
   "version": "v0.22.2",
   "name": "Brick by Brick",
@@ -16,14 +16,15 @@
     "name": "Test"
    },
    {
-    "name": "Package"
+    "name": "Package",
+    "took": 9
    },
    {
     "name": "Upload"
    }
   ],
-  "step": 3,
-  "since": "2026-12-31T22:31:27Z"
+  "step": 4,
+  "since": "2026-12-31T22:40:04Z"
  },
  "now": [
   "Blowing up the castle's bridges",
@@ -33,5 +34,10 @@
  ],
  "later": [
   "Smoother play in the castle"
- ]
+ ],
+ "took": {
+  "Package": [
+   9
+  ]
+ }
 }
