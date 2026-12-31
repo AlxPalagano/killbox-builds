@@ -1,7 +1,32 @@
 {
  "format": 1,
- "updated": "2026-12-31T22:43:02Z",
+ "updated": "2026-12-31T22:50:01Z",
+ "next": {
+  "version": "v0.23.0",
+  "steps": [
+   {
+    "name": "Changes",
+    "took": 1
+   },
+   {
+    "name": "Compile"
+   },
+   {
+    "name": "Test"
+   },
+   {
+    "name": "Package"
+   },
+   {
+    "name": "Upload"
+   }
+  ],
+  "step": 1,
+  "since": "2026-12-31T22:50:01Z"
+ },
  "now": [
+  "New flames for torches, fires and the chainsaw",
+  "Darker nights",
   "Blowing up the castle's bridges",
   "Snow on the castle's walls",
   "New rules for dying and for wild zombies",
