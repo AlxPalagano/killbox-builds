@@ -1,31 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-31T22:40:04Z",
- "next": {
-  "version": "v0.22.2",
-  "name": "Brick by Brick",
-  "steps": [
-   {
-    "name": "Changes",
-    "took": 1
-   },
-   {
-    "name": "Compile"
-   },
-   {
-    "name": "Test"
-   },
-   {
-    "name": "Package",
-    "took": 9
-   },
-   {
-    "name": "Upload"
-   }
-  ],
-  "step": 4,
-  "since": "2026-12-31T22:40:04Z"
- },
+ "updated": "2026-12-31T22:43:02Z",
  "now": [
   "Blowing up the castle's bridges",
   "Snow on the castle's walls",
@@ -35,9 +10,18 @@
  "later": [
   "Smoother play in the castle"
  ],
+ "done": [
+  {
+   "what": "v0.22.2, Brick by Brick is out",
+   "when": "2026-12-31T22:43:02Z"
+  }
+ ],
  "took": {
   "Package": [
    9
+  ],
+  "Upload": [
+   3
   ]
  }
 }
