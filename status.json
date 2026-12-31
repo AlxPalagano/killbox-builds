@@ -1,0 +1,37 @@
+{
+ "format": 1,
+ "updated": "2026-12-31T22:13:59Z",
+ "next": {
+  "version": "v0.23.0",
+  "steps": [
+   {
+    "name": "Changes",
+    "took": 1
+   },
+   {
+    "name": "Compile"
+   },
+   {
+    "name": "Test"
+   },
+   {
+    "name": "Package"
+   },
+   {
+    "name": "Upload"
+   }
+  ],
+  "step": 2,
+  "since": "2026-12-31T22:13:59Z"
+ },
+ "now": [
+  "Blowing up the castle's bridges",
+  "Snow on the castle's walls",
+  "New rules for dying and for wild zombies",
+  "The vote on the next map"
+ ],
+ "later": [
+  "Smoother play in the castle",
+  "A Linux version"
+ ]
+}
