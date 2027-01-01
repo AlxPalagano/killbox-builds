@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T22:14:08Z",
+ "updated": "2027-01-01T22:26:29Z",
  "next": {
   "version": "v0.26.0",
   "steps": [
@@ -23,6 +23,13 @@
   "step": 1,
   "since": "2027-01-01T20:04:49Z"
  },
+ "now": [
+  "Boomstick: a stronger double-barrel gun with glowing shot",
+  "Brute charges you can survive",
+  "Volume slider that works at once",
+  "New main menu and loadout page",
+  "Finer blood close to your eyes"
+ ],
  "later": [
   "Small savings for the processor",
   "Less waiting for physics",
