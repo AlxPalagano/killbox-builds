@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T08:28:50Z",
+ "updated": "2027-01-01T08:36:34Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -48,12 +48,7 @@
   "The castle loads faster",
   "Less waiting for physics",
   "New player characters, once they are approved",
-  "Smoother falling castle bridges",
-  "Siege crossbow",
-  "Crate parachutes you can shoot down",
-  "Sign for where a hit came from",
-  "Invert switches for melee",
-  "Landmarks in the castle"
+  "Smoother falling castle bridges"
  ],
  "done": [
   {
