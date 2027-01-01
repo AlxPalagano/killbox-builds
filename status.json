@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T11:31:53Z",
+ "updated": "2027-01-01T11:40:53Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -25,8 +25,7 @@
   "since": "2027-01-01T08:28:50Z"
  },
  "now": [
-  "New player characters, once they are approved",
-  "Better settings for weak PCs"
+  "New player characters, once they are approved"
  ],
  "later": [
   "Lighter snow",
@@ -36,6 +35,10 @@
   "Smoother falling castle bridges"
  ],
  "done": [
+  {
+   "what": "Better settings for weak PCs",
+   "when": "2027-01-01T11:40:53Z"
+  },
   {
    "what": "Adrenaline: take it in hand with Y, for yourself or a friend",
    "when": "2027-01-01T11:31:49Z"
@@ -54,10 +57,6 @@
   },
   {
    "what": "Trees that catch fire easily",
-   "when": "2027-01-01T08:56:24Z"
-  },
-  {
-   "what": "Walkie-talkie: opens again where you left it",
    "when": "2027-01-01T08:56:24Z"
   }
  ],
