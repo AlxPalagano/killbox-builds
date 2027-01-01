@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T21:40:39Z",
+ "updated": "2027-01-01T21:40:43Z",
  "next": {
   "version": "v0.26.0",
   "steps": [
@@ -24,7 +24,6 @@
   "since": "2027-01-01T20:04:49Z"
  },
  "now": [
-  "Straighter snow edges",
   "Uppercuts that send zombies flying, and natural blood splashes"
  ],
  "later": [
