@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T11:31:49Z",
+ "updated": "2027-01-01T11:31:53Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -25,11 +25,11 @@
   "since": "2027-01-01T08:28:50Z"
  },
  "now": [
-  "New player characters, once they are approved"
+  "New player characters, once they are approved",
+  "Better settings for weak PCs"
  ],
  "later": [
   "Lighter snow",
-  "Better settings for weak PCs",
   "Small savings for the processor",
   "A cheaper True Lens",
   "Less waiting for physics",
