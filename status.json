@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T21:40:43Z",
+ "updated": "2027-01-01T21:40:47Z",
  "next": {
   "version": "v0.26.0",
   "steps": [
@@ -30,7 +30,8 @@
   "Small savings for the processor",
   "Less waiting for physics",
   "Smoother falling castle bridges",
-  "NVIDIA DLSS: more frames on GeForce RTX cards, off until you choose it"
+  "NVIDIA DLSS: more frames on GeForce RTX cards, off until you choose it",
+  "Straighter snow edges"
  ],
  "done": [
   {
