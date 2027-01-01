@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T15:09:19Z",
+ "updated": "2027-01-01T16:26:06Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -27,8 +27,6 @@
  "now": [
   "New player characters, once they are approved",
   "Lever-action rifle",
-  "Colt Commander: after an empty reload, one click or R lets the slide forward",
-  "Two new tips on the loading screen: torches and flares, and what a torch sets on fire",
   "Better kick sounds",
   "Equipment sounds",
   "Zombie footsteps",
@@ -44,6 +42,14 @@
  ],
  "done": [
   {
+   "what": "Two new tips on the loading screen: torches and flares, and what a torch sets on fire",
+   "when": "2027-01-01T16:26:06Z"
+  },
+  {
+   "what": "Colt Commander: after an empty reload, one click or R lets the slide forward",
+   "when": "2027-01-01T16:26:06Z"
+  },
+  {
    "what": "Lever action rifle: one click works the lever, the next one fires",
    "when": "2027-01-01T13:50:54Z"
   },
@@ -58,14 +64,6 @@
   {
    "what": "Better settings for weak PCs",
    "when": "2027-01-01T11:40:53Z"
-  },
-  {
-   "what": "Adrenaline: take it in hand with Y, for yourself or a friend",
-   "when": "2027-01-01T11:31:49Z"
-  },
-  {
-   "what": "Faster big fights",
-   "when": "2027-01-01T11:31:49Z"
   }
  ],
  "took": {
