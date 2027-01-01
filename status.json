@@ -1,13 +1,14 @@
 {
  "format": 1,
- "updated": "2027-01-01T05:42:09Z",
- "now": [
-  "Little Fort in the same stone as the castle"
- ],
+ "updated": "2027-01-01T05:43:04Z",
  "later": [
   "Smoother play in the castle"
  ],
  "done": [
+  {
+   "what": "Little Fort in the same stone as the castle",
+   "when": "2027-01-01T05:43:04Z"
+  },
   {
    "what": "v0.24.0, Boomstick is out",
    "when": "2027-01-01T05:42:09Z"
