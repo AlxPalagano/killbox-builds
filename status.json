@@ -1,8 +1,48 @@
 {
  "format": 1,
- "updated": "2027-01-01T05:43:04Z",
+ "updated": "2027-01-01T07:49:41Z",
+ "next": {
+  "version": "v0.25.0",
+  "steps": [
+   {
+    "name": "Changes",
+    "took": 1
+   },
+   {
+    "name": "Compile"
+   },
+   {
+    "name": "Test"
+   },
+   {
+    "name": "Package"
+   },
+   {
+    "name": "Upload"
+   }
+  ],
+  "step": 2,
+  "since": "2027-01-01T07:49:41Z"
+ },
+ "now": [
+  "Coach gun: a weaker push",
+  "Flyer: a quieter shriek",
+  "Adrenaline: take it in hand with Y, for yourself or a friend",
+  "Walkie-talkie: opens again where you left it",
+  "Trees that catch fire easily",
+  "No Windows Security window when you play alone",
+  "Revolver: friends see how you load it",
+  "Zombies find their way with less work for the processor"
+ ],
  "later": [
-  "Smoother play in the castle"
+  "Lighter snow",
+  "Better settings for weak PCs",
+  "Small savings for the processor",
+  "A cheaper True Lens",
+  "The castle loads faster",
+  "Less waiting for physics",
+  "New player characters, once they are approved",
+  "Smoother falling castle bridges"
  ],
  "done": [
   {
