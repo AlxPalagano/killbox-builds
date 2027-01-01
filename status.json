@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T21:40:47Z",
+ "updated": "2027-01-01T22:14:08Z",
  "next": {
   "version": "v0.26.0",
   "steps": [
@@ -23,9 +23,6 @@
   "step": 1,
   "since": "2027-01-01T20:04:49Z"
  },
- "now": [
-  "Uppercuts that send zombies flying, and natural blood splashes"
- ],
  "later": [
   "Small savings for the processor",
   "Less waiting for physics",
@@ -34,6 +31,10 @@
   "Straighter snow edges"
  ],
  "done": [
+  {
+   "what": "Uppercuts that send zombies flying, and natural blood splashes",
+   "when": "2027-01-01T22:14:08Z"
+  },
   {
    "what": "Crater hole",
    "when": "2027-01-01T21:40:39Z"
@@ -53,10 +54,6 @@
   {
    "what": "The feathered soldier's new look",
    "when": "2027-01-01T21:40:39Z"
-  },
-  {
-   "what": "v0.25.0 is out",
-   "when": "2027-01-01T20:04:22Z"
   }
  ],
  "took": {
