@@ -5,8 +5,7 @@
   "version": "v0.25.0",
   "steps": [
    {
-    "name": "Changes",
-    "took": 1
+    "name": "Changes"
    },
    {
     "name": "Compile"
