@@ -1,6 +1,30 @@
 {
  "format": 1,
- "updated": "2027-01-01T02:01:07Z",
+ "updated": "2027-01-01T05:20:16Z",
+ "next": {
+  "version": "v0.24.0",
+  "name": "Boomstick",
+  "steps": [
+   {
+    "name": "Changes",
+    "took": 1
+   },
+   {
+    "name": "Compile"
+   },
+   {
+    "name": "Test"
+   },
+   {
+    "name": "Package"
+   },
+   {
+    "name": "Upload"
+   }
+  ],
+  "step": 1,
+  "since": "2027-01-01T05:20:16Z"
+ },
  "now": [
   "Little Fort in the same stone as the castle"
  ],
