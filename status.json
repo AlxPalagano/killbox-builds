@@ -1,8 +1,9 @@
 {
  "format": 1,
- "updated": "2027-01-01T01:47:43Z",
+ "updated": "2027-01-01T01:55:33Z",
  "next": {
   "version": "v0.23.0",
+  "name": "Pale Flame",
   "steps": [
    {
     "name": "Changes",
@@ -17,27 +18,27 @@
     "took": 121
    },
    {
-    "name": "Package"
+    "name": "Package",
+    "took": 8
    },
    {
     "name": "Upload"
    }
   ],
-  "step": 3,
-  "since": "2027-01-01T01:47:43Z"
+  "step": 4,
+  "since": "2027-01-01T01:55:33Z"
  },
  "now": [
-  "New flames for torches, fires and the chainsaw",
-  "Darker nights",
-  "Blowing up the castle's bridges",
-  "Snow on the castle's walls",
-  "New rules for dying and for wild zombies",
-  "The vote on the next map"
+  "Putting the finished build online"
  ],
  "later": [
   "Smoother play in the castle"
  ],
  "done": [
+  {
+   "what": "All tests passed",
+   "when": "2027-01-01T01:55:33Z"
+  },
   {
    "what": "v0.22.2, Brick by Brick is out",
    "when": "2026-12-31T22:43:02Z"
@@ -48,7 +49,8 @@
    56
   ],
   "Package": [
-   9
+   9,
+   8
   ],
   "Test": [
    121
