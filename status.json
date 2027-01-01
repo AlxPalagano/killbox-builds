@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T19:24:01Z",
+ "updated": "2027-01-01T19:38:55Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -12,7 +12,8 @@
     "name": "Compile"
    },
    {
-    "name": "Test"
+    "name": "Test",
+    "took": 670
    },
    {
     "name": "Package"
@@ -21,8 +22,8 @@
     "name": "Upload"
    }
   ],
-  "step": 2,
-  "since": "2027-01-01T08:28:50Z"
+  "step": 3,
+  "since": "2027-01-01T19:38:55Z"
  },
  "now": [
   "New player characters with real hands on the guns",
@@ -79,7 +80,8 @@
    15
   ],
   "Test": [
-   121
+   121,
+   670
   ],
   "Upload": [
    3,
