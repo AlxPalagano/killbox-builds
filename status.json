@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T12:00:11Z",
+ "updated": "2027-01-01T13:21:47Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -25,7 +25,8 @@
   "since": "2027-01-01T08:28:50Z"
  },
  "now": [
-  "New player characters, once they are approved"
+  "New player characters, once they are approved",
+  "Lever action rifle: one click works the lever, the next one fires"
  ],
  "later": [
   "Small savings for the processor",
