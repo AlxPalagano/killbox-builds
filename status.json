@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T16:53:35Z",
+ "updated": "2027-01-01T18:24:13Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -30,13 +30,7 @@
   "Better kick sounds",
   "Equipment sounds",
   "Zombie footsteps",
-  "Less graphics memory",
-  "Shiny zombies that strong light shines through",
-  "New inventory screen in the style of the HUD",
-  "Inventory opens the backpack",
-  "magazines fill themselves",
-  "whole guns can be unloaded",
-  "Smooth guns, chainsaw and melee weapons instead of voxel ones"
+  "Shiny zombies that strong light shines through"
  ],
  "later": [
   "Small savings for the processor",
@@ -46,28 +40,28 @@
  ],
  "done": [
   {
-   "what": "Two new tips on the loading screen: torches and flares, and what a torch sets on fire",
-   "when": "2027-01-01T16:26:06Z"
+   "what": "Less graphics memory",
+   "when": "2027-01-01T18:24:13Z"
   },
   {
-   "what": "Colt Commander: after an empty reload, one click or R lets the slide forward",
-   "when": "2027-01-01T16:26:06Z"
+   "what": "Smooth guns, chainsaw and melee weapons instead of voxel ones",
+   "when": "2027-01-01T18:24:13Z"
   },
   {
-   "what": "Lever action rifle: one click works the lever, the next one fires",
-   "when": "2027-01-01T13:50:54Z"
+   "what": "whole guns can be unloaded",
+   "when": "2027-01-01T18:24:13Z"
   },
   {
-   "what": "A cheaper True Lens",
-   "when": "2027-01-01T12:00:11Z"
+   "what": "magazines fill themselves",
+   "when": "2027-01-01T18:24:13Z"
   },
   {
-   "what": "Lighter snow",
-   "when": "2027-01-01T12:00:11Z"
+   "what": "Inventory opens the backpack",
+   "when": "2027-01-01T18:24:13Z"
   },
   {
-   "what": "Better settings for weak PCs",
-   "when": "2027-01-01T11:40:53Z"
+   "what": "New inventory screen in the style of the HUD",
+   "when": "2027-01-01T18:24:13Z"
   }
  ],
  "took": {
