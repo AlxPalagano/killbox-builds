@@ -1,31 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T19:59:27Z",
- "next": {
-  "version": "v0.25.0",
-  "steps": [
-   {
-    "name": "Changes",
-    "took": 34
-   },
-   {
-    "name": "Compile"
-   },
-   {
-    "name": "Test",
-    "took": 670
-   },
-   {
-    "name": "Package",
-    "took": 21
-   },
-   {
-    "name": "Upload"
-   }
-  ],
-  "step": 4,
-  "since": "2027-01-01T19:59:27Z"
- },
+ "updated": "2027-01-01T20:04:22Z",
  "now": [
   "New player characters with real hands on the guns",
   "Lever-action rifle",
@@ -39,6 +14,10 @@
   "NVIDIA DLSS: more frames on GeForce RTX cards, off until you choose it"
  ],
  "done": [
+  {
+   "what": "v0.25.0 is out",
+   "when": "2027-01-01T20:04:22Z"
+  },
   {
    "what": "One more lost gun when three or more play",
    "when": "2027-01-01T19:24:01Z"
@@ -57,10 +36,6 @@
   },
   {
    "what": "magazines fill themselves",
-   "when": "2027-01-01T18:24:13Z"
-  },
-  {
-   "what": "Inventory opens the backpack",
    "when": "2027-01-01T18:24:13Z"
   }
  ],
@@ -85,7 +60,8 @@
   "Upload": [
    3,
    5,
-   3
+   3,
+   5
   ]
  }
 }
