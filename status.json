@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T18:24:13Z",
+ "updated": "2027-01-01T19:01:06Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -25,11 +25,13 @@
   "since": "2027-01-01T08:28:50Z"
  },
  "now": [
-  "New player characters, once they are approved",
+  "New player characters with real hands on the guns",
   "Lever-action rifle",
+  "One more lost gun when three or more play",
   "Better kick sounds",
   "Equipment sounds",
   "Zombie footsteps",
+  "Six zombies return",
   "Shiny zombies that strong light shines through"
  ],
  "later": [
