@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T14:57:11Z",
+ "updated": "2027-01-01T15:00:42Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -30,7 +30,9 @@
   "Colt Commander: after an empty reload, one click or R lets the slide forward",
   "Two new tips on the loading screen: torches and flares, and what a torch sets on fire",
   "Better kick sounds",
-  "Equipment sounds"
+  "Equipment sounds",
+  "Less graphics memory",
+  "Shiny, translucent enemies"
  ],
  "later": [
   "Small savings for the processor",
