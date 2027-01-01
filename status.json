@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T08:56:24Z",
+ "updated": "2027-01-01T11:31:49Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -25,7 +25,6 @@
   "since": "2027-01-01T08:28:50Z"
  },
  "now": [
-  "Adrenaline: take it in hand with Y, for yourself or a friend",
   "New player characters, once they are approved"
  ],
  "later": [
@@ -33,11 +32,22 @@
   "Better settings for weak PCs",
   "Small savings for the processor",
   "A cheaper True Lens",
-  "The castle loads faster",
   "Less waiting for physics",
   "Smoother falling castle bridges"
  ],
  "done": [
+  {
+   "what": "Adrenaline: take it in hand with Y, for yourself or a friend",
+   "when": "2027-01-01T11:31:49Z"
+  },
+  {
+   "what": "Faster big fights",
+   "when": "2027-01-01T11:31:49Z"
+  },
+  {
+   "what": "The castle loads faster",
+   "when": "2027-01-01T11:31:49Z"
+  },
   {
    "what": "No Windows Security window when you play alone",
    "when": "2027-01-01T08:56:24Z"
@@ -49,18 +59,6 @@
   {
    "what": "Walkie-talkie: opens again where you left it",
    "when": "2027-01-01T08:56:24Z"
-  },
-  {
-   "what": "Flyer: a quieter shriek",
-   "when": "2027-01-01T08:56:24Z"
-  },
-  {
-   "what": "Coach gun: a weaker push",
-   "when": "2027-01-01T08:56:24Z"
-  },
-  {
-   "what": "Zombies find their way with less work for the processor",
-   "when": "2027-01-01T08:55:58Z"
   }
  ],
  "took": {
