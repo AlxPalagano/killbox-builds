@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T22:37:40Z",
+ "updated": "2027-01-01T22:38:16Z",
  "next": {
   "version": "v0.26.0",
   "steps": [
@@ -28,7 +28,8 @@
   "Brute charges you can survive",
   "Volume slider that works at once",
   "New main menu and loadout page",
-  "Finer blood close to your eyes"
+  "Finer blood close to your eyes",
+  "A hint that shows how to throw a melee weapon"
  ],
  "later": [
   "Small savings for the processor",
