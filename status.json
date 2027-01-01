@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T08:55:58Z",
+ "updated": "2027-01-01T08:56:24Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -25,13 +25,8 @@
   "since": "2027-01-01T08:28:50Z"
  },
  "now": [
-  "Coach gun: a weaker push",
-  "Flyer: a quieter shriek",
   "Adrenaline: take it in hand with Y, for yourself or a friend",
-  "Walkie-talkie: opens again where you left it",
-  "Trees that catch fire easily",
-  "No Windows Security window when you play alone",
-  "New player characters"
+  "New player characters, once they are approved"
  ],
  "later": [
   "Lighter snow",
@@ -40,32 +35,31 @@
   "A cheaper True Lens",
   "The castle loads faster",
   "Less waiting for physics",
-  "New player characters, once they are approved",
   "Smoother falling castle bridges"
  ],
  "done": [
   {
+   "what": "No Windows Security window when you play alone",
+   "when": "2027-01-01T08:56:24Z"
+  },
+  {
+   "what": "Trees that catch fire easily",
+   "when": "2027-01-01T08:56:24Z"
+  },
+  {
+   "what": "Walkie-talkie: opens again where you left it",
+   "when": "2027-01-01T08:56:24Z"
+  },
+  {
+   "what": "Flyer: a quieter shriek",
+   "when": "2027-01-01T08:56:24Z"
+  },
+  {
+   "what": "Coach gun: a weaker push",
+   "when": "2027-01-01T08:56:24Z"
+  },
+  {
    "what": "Zombies find their way with less work for the processor",
-   "when": "2027-01-01T08:55:58Z"
-  },
-  {
-   "what": "Revolver: friends see how you load it",
-   "when": "2027-01-01T08:55:58Z"
-  },
-  {
-   "what": "Banners on the castle's sides and bridges",
-   "when": "2027-01-01T08:55:58Z"
-  },
-  {
-   "what": "Stars and a moon at night",
-   "when": "2027-01-01T08:55:58Z"
-  },
-  {
-   "what": "See and hear which side a hit came from",
-   "when": "2027-01-01T08:55:58Z"
-  },
-  {
-   "what": "Switches to invert melee swings",
    "when": "2027-01-01T08:55:58Z"
   }
  ],
