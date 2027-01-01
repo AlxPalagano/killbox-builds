@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T07:49:41Z",
+ "updated": "2027-01-01T07:54:43Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -20,8 +20,8 @@
     "name": "Upload"
    }
   ],
-  "step": 2,
-  "since": "2027-01-01T07:49:41Z"
+  "step": 0,
+  "since": "2027-01-01T07:54:43Z"
  },
  "now": [
   "Coach gun: a weaker push",
