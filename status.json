@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T11:40:53Z",
+ "updated": "2027-01-01T12:00:11Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -28,13 +28,19 @@
   "New player characters, once they are approved"
  ],
  "later": [
-  "Lighter snow",
   "Small savings for the processor",
-  "A cheaper True Lens",
   "Less waiting for physics",
   "Smoother falling castle bridges"
  ],
  "done": [
+  {
+   "what": "A cheaper True Lens",
+   "when": "2027-01-01T12:00:11Z"
+  },
+  {
+   "what": "Lighter snow",
+   "when": "2027-01-01T12:00:11Z"
+  },
   {
    "what": "Better settings for weak PCs",
    "when": "2027-01-01T11:40:53Z"
@@ -50,14 +56,6 @@
   {
    "what": "The castle loads faster",
    "when": "2027-01-01T11:31:49Z"
-  },
-  {
-   "what": "No Windows Security window when you play alone",
-   "when": "2027-01-01T08:56:24Z"
-  },
-  {
-   "what": "Trees that catch fire easily",
-   "when": "2027-01-01T08:56:24Z"
   }
  ],
  "took": {
