@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T15:00:42Z",
+ "updated": "2027-01-01T15:04:36Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -32,7 +32,8 @@
   "Better kick sounds",
   "Equipment sounds",
   "Less graphics memory",
-  "Shiny, translucent enemies"
+  "Shiny, translucent enemies",
+  "Zombie footsteps"
  ],
  "later": [
   "Small savings for the processor",
