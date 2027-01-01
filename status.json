@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T20:04:49Z",
+ "updated": "2027-01-01T20:38:50Z",
  "next": {
   "version": "v0.26.0",
   "steps": [
@@ -29,7 +29,8 @@
   "Kick, equipment and footstep sounds",
   "Zombies made of voxels",
   "Straighter snow edges",
-  "Crater hole"
+  "Crater hole",
+  "Uppercuts that send zombies flying, and natural blood splashes"
  ],
  "later": [
   "Small savings for the processor",
