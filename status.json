@@ -1,11 +1,12 @@
 {
  "format": 1,
- "updated": "2027-01-01T08:05:08Z",
+ "updated": "2027-01-01T08:28:50Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
    {
-    "name": "Changes"
+    "name": "Changes",
+    "took": 34
    },
    {
     "name": "Compile"
@@ -20,8 +21,8 @@
     "name": "Upload"
    }
   ],
-  "step": 0,
-  "since": "2027-01-01T07:54:43Z"
+  "step": 2,
+  "since": "2027-01-01T08:28:50Z"
  },
  "now": [
   "Coach gun: a weaker push",
@@ -31,7 +32,13 @@
   "Trees that catch fire easily",
   "No Windows Security window when you play alone",
   "Revolver: friends see how you load it",
-  "Zombies find their way with less work for the processor"
+  "Zombies find their way with less work for the processor",
+  "Shoot down or burn a supply crate's parachute",
+  "Hardcore chosen in the menu after your first win",
+  "Switches to invert melee swings",
+  "See and hear which side a hit came from",
+  "Stars and a moon at night",
+  "Banners on the castle's sides and bridges"
  ],
  "later": [
   "Lighter snow",
@@ -46,8 +53,7 @@
   "Crate parachutes you can shoot down",
   "Sign for where a hit came from",
   "Invert switches for melee",
-  "Landmarks in the castle",
-  "Stars and a moon at night"
+  "Landmarks in the castle"
  ],
  "done": [
   {
@@ -72,6 +78,9 @@
   }
  ],
  "took": {
+  "Changes": [
+   34
+  ],
   "Compile": [
    56,
    4
