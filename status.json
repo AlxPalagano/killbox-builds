@@ -1,32 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T05:38:53Z",
- "next": {
-  "version": "v0.24.0",
-  "name": "Boomstick",
-  "steps": [
-   {
-    "name": "Changes",
-    "took": 1
-   },
-   {
-    "name": "Compile",
-    "took": 4
-   },
-   {
-    "name": "Test"
-   },
-   {
-    "name": "Package",
-    "took": 15
-   },
-   {
-    "name": "Upload"
-   }
-  ],
-  "step": 4,
-  "since": "2027-01-01T05:38:53Z"
- },
+ "updated": "2027-01-01T05:42:09Z",
  "now": [
   "Little Fort in the same stone as the castle"
  ],
@@ -34,6 +8,10 @@
   "Smoother play in the castle"
  ],
  "done": [
+  {
+   "what": "v0.24.0, Boomstick is out",
+   "when": "2027-01-01T05:42:09Z"
+  },
   {
    "what": "v0.23.0, Pale Flame is out",
    "when": "2027-01-01T02:00:42Z"
@@ -62,7 +40,8 @@
   ],
   "Upload": [
    3,
-   5
+   5,
+   3
   ]
  }
 }
