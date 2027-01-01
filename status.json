@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T08:36:34Z",
+ "updated": "2027-01-01T08:55:58Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -31,14 +31,7 @@
   "Walkie-talkie: opens again where you left it",
   "Trees that catch fire easily",
   "No Windows Security window when you play alone",
-  "Revolver: friends see how you load it",
-  "Zombies find their way with less work for the processor",
-  "Shoot down or burn a supply crate's parachute",
-  "Hardcore chosen in the menu after your first win",
-  "Switches to invert melee swings",
-  "See and hear which side a hit came from",
-  "Stars and a moon at night",
-  "Banners on the castle's sides and bridges"
+  "New player characters"
  ],
  "later": [
   "Lighter snow",
@@ -52,24 +45,28 @@
  ],
  "done": [
   {
-   "what": "Little Fort in the same stone as the castle",
-   "when": "2027-01-01T05:43:04Z"
+   "what": "Zombies find their way with less work for the processor",
+   "when": "2027-01-01T08:55:58Z"
   },
   {
-   "what": "v0.24.0, Boomstick is out",
-   "when": "2027-01-01T05:42:09Z"
+   "what": "Revolver: friends see how you load it",
+   "when": "2027-01-01T08:55:58Z"
   },
   {
-   "what": "v0.23.0, Pale Flame is out",
-   "when": "2027-01-01T02:00:42Z"
+   "what": "Banners on the castle's sides and bridges",
+   "when": "2027-01-01T08:55:58Z"
   },
   {
-   "what": "All tests passed",
-   "when": "2027-01-01T01:55:33Z"
+   "what": "Stars and a moon at night",
+   "when": "2027-01-01T08:55:58Z"
   },
   {
-   "what": "v0.22.2, Brick by Brick is out",
-   "when": "2026-12-31T22:43:02Z"
+   "what": "See and hear which side a hit came from",
+   "when": "2027-01-01T08:55:58Z"
+  },
+  {
+   "what": "Switches to invert melee swings",
+   "when": "2027-01-01T08:55:58Z"
   }
  ],
  "took": {
