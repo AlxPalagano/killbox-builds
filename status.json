@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T19:38:55Z",
+ "updated": "2027-01-01T19:59:21Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -28,11 +28,8 @@
  "now": [
   "New player characters with real hands on the guns",
   "Lever-action rifle",
-  "Better kick sounds",
-  "Equipment sounds",
-  "Zombie footsteps",
-  "Six zombies return",
-  "Shiny zombies that strong light shines through"
+  "New inventory screen",
+  "Smooth weapons and gear"
  ],
  "later": [
   "Small savings for the processor",
