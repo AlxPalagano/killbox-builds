@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T22:26:29Z",
+ "updated": "2027-01-01T22:37:40Z",
  "next": {
   "version": "v0.26.0",
   "steps": [
@@ -35,7 +35,8 @@
   "Less waiting for physics",
   "Smoother falling castle bridges",
   "NVIDIA DLSS: more frames on GeForce RTX cards, off until you choose it",
-  "Straighter snow edges"
+  "Straighter snow edges",
+  "Castle banners removed"
  ],
  "done": [
   {
