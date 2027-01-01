@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-31T23:46:19Z",
+ "updated": "2027-01-01T01:47:43Z",
  "next": {
   "version": "v0.23.0",
   "steps": [
@@ -13,7 +13,8 @@
     "took": 56
    },
    {
-    "name": "Test"
+    "name": "Test",
+    "took": 121
    },
    {
     "name": "Package"
@@ -22,8 +23,8 @@
     "name": "Upload"
    }
   ],
-  "step": 2,
-  "since": "2026-12-31T23:46:19Z"
+  "step": 3,
+  "since": "2027-01-01T01:47:43Z"
  },
  "now": [
   "New flames for torches, fires and the chainsaw",
@@ -48,6 +49,9 @@
   ],
   "Package": [
    9
+  ],
+  "Test": [
+   121
   ],
   "Upload": [
    3
