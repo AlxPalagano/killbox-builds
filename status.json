@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T15:05:51Z",
+ "updated": "2027-01-01T15:09:19Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -33,7 +33,8 @@
   "Equipment sounds",
   "Zombie footsteps",
   "Less graphics memory",
-  "Shiny zombies that strong light shines through"
+  "Shiny zombies that strong light shines through",
+  "New inventory screen in the style of the HUD"
  ],
  "later": [
   "Small savings for the processor",
