@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T20:38:50Z",
+ "updated": "2027-01-01T21:40:39Z",
  "next": {
   "version": "v0.26.0",
   "steps": [
@@ -24,12 +24,7 @@
   "since": "2027-01-01T20:04:49Z"
  },
  "now": [
-  "The feathered soldier's new look",
-  "Light skin on the soldier's arms",
-  "Kick, equipment and footstep sounds",
-  "Zombies made of voxels",
   "Straighter snow edges",
-  "Crater hole",
   "Uppercuts that send zombies flying, and natural blood splashes"
  ],
  "later": [
@@ -40,28 +35,28 @@
  ],
  "done": [
   {
+   "what": "Crater hole",
+   "when": "2027-01-01T21:40:39Z"
+  },
+  {
+   "what": "Zombies made of voxels",
+   "when": "2027-01-01T21:40:39Z"
+  },
+  {
+   "what": "Kick, equipment and footstep sounds",
+   "when": "2027-01-01T21:40:39Z"
+  },
+  {
+   "what": "Light skin on the soldier's arms",
+   "when": "2027-01-01T21:40:39Z"
+  },
+  {
+   "what": "The feathered soldier's new look",
+   "when": "2027-01-01T21:40:39Z"
+  },
+  {
    "what": "v0.25.0 is out",
    "when": "2027-01-01T20:04:22Z"
-  },
-  {
-   "what": "One more lost gun when three or more play",
-   "when": "2027-01-01T19:24:01Z"
-  },
-  {
-   "what": "Less graphics memory",
-   "when": "2027-01-01T18:24:13Z"
-  },
-  {
-   "what": "Smooth guns, chainsaw and melee weapons instead of voxel ones",
-   "when": "2027-01-01T18:24:13Z"
-  },
-  {
-   "what": "whole guns can be unloaded",
-   "when": "2027-01-01T18:24:13Z"
-  },
-  {
-   "what": "magazines fill themselves",
-   "when": "2027-01-01T18:24:13Z"
   }
  ],
  "took": {
