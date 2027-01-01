@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T16:26:06Z",
+ "updated": "2027-01-01T16:26:18Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -32,7 +32,10 @@
   "Zombie footsteps",
   "Less graphics memory",
   "Shiny zombies that strong light shines through",
-  "New inventory screen in the style of the HUD"
+  "New inventory screen in the style of the HUD",
+  "Inventory opens the backpack",
+  "magazines fill themselves",
+  "whole guns can be unloaded"
  ],
  "later": [
   "Small savings for the processor",
