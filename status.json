@@ -1,11 +1,35 @@
 {
  "format": 1,
- "updated": "2027-01-01T20:04:22Z",
+ "updated": "2027-01-01T20:04:49Z",
+ "next": {
+  "version": "v0.26.0",
+  "steps": [
+   {
+    "name": "Changes"
+   },
+   {
+    "name": "Compile"
+   },
+   {
+    "name": "Test"
+   },
+   {
+    "name": "Package"
+   },
+   {
+    "name": "Upload"
+   }
+  ],
+  "step": 1,
+  "since": "2027-01-01T20:04:49Z"
+ },
  "now": [
-  "New player characters with real hands on the guns",
-  "Lever-action rifle",
-  "New inventory screen",
-  "Smooth weapons and gear"
+  "The feathered soldier's new look",
+  "Light skin on the soldier's arms",
+  "Kick, equipment and footstep sounds",
+  "Zombies made of voxels",
+  "Straighter snow edges",
+  "Crater hole"
  ],
  "later": [
   "Small savings for the processor",
