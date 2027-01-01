@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T19:01:06Z",
+ "updated": "2027-01-01T19:24:01Z",
  "next": {
   "version": "v0.25.0",
   "steps": [
@@ -27,7 +27,6 @@
  "now": [
   "New player characters with real hands on the guns",
   "Lever-action rifle",
-  "One more lost gun when three or more play",
   "Better kick sounds",
   "Equipment sounds",
   "Zombie footsteps",
@@ -41,6 +40,10 @@
   "NVIDIA DLSS: more frames on GeForce RTX cards, off until you choose it"
  ],
  "done": [
+  {
+   "what": "One more lost gun when three or more play",
+   "when": "2027-01-01T19:24:01Z"
+  },
   {
    "what": "Less graphics memory",
    "when": "2027-01-01T18:24:13Z"
@@ -59,10 +62,6 @@
   },
   {
    "what": "Inventory opens the backpack",
-   "when": "2027-01-01T18:24:13Z"
-  },
-  {
-   "what": "New inventory screen in the style of the HUD",
    "when": "2027-01-01T18:24:13Z"
   }
  ],
