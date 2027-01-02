@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-02T07:05:04Z",
+ "updated": "2027-01-02T07:16:29Z",
  "next": {
   "version": "v0.26.0",
   "steps": [
@@ -16,14 +16,15 @@
     "took": 340
    },
    {
-    "name": "Package"
+    "name": "Package",
+    "took": 11
    },
    {
     "name": "Upload"
    }
   ],
-  "step": 3,
-  "since": "2027-01-02T07:05:04Z"
+  "step": 4,
+  "since": "2027-01-02T07:16:29Z"
  },
  "now": [
   "A hint that shows how to throw a melee weapon",
@@ -82,7 +83,8 @@
    9,
    8,
    15,
-   21
+   21,
+   11
   ],
   "Test": [
    121,
