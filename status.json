@@ -1,6 +1,31 @@
 {
  "format": 1,
- "updated": "2027-01-02T07:24:22Z",
+ "updated": "2027-01-02T07:24:28Z",
+ "next": {
+  "version": "v0.27.0",
+  "steps": [
+   {
+    "name": "Changes"
+   },
+   {
+    "name": "Compile"
+   },
+   {
+    "name": "Test"
+   },
+   {
+    "name": "Package"
+   },
+   {
+    "name": "Upload"
+   }
+  ],
+  "step": 0,
+  "since": "2027-01-02T07:24:28Z"
+ },
+ "now": [
+  "Fixes from the newest playtest"
+ ],
  "later": [
   "Small savings for the processor",
   "Less waiting for physics",
