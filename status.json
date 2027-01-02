@@ -1,48 +1,36 @@
 {
  "format": 1,
- "updated": "2027-01-02T07:20:25Z",
- "now": [
-  "A hint that shows how to throw a melee weapon",
-  "Knife slash on its own key",
-  "Castle banners removed",
-  "Smoother falling castle bridges",
-  "New lettering in all menus",
-  "Soldier's camouflage is back"
- ],
+ "updated": "2027-01-02T07:24:22Z",
  "later": [
   "Small savings for the processor",
   "Less waiting for physics",
   "NVIDIA DLSS: more frames on GeForce RTX cards, off until you choose it",
-  "Straighter snow edges",
-  "C4 and dynamite satchels",
-  "A chainsaw that bites and shakes",
-  "Real 3D sound for headphones",
   "Steadier charging brute"
  ],
  "done": [
   {
-   "what": "v0.26.0 is out",
-   "when": "2027-01-02T07:20:25Z"
+   "what": "Snow on soldiers and zombies",
+   "when": "2027-01-02T07:24:22Z"
   },
   {
-   "what": "Finer blood close to your eyes",
-   "when": "2027-01-02T01:03:43Z"
+   "what": "A Russian soldier to choose",
+   "when": "2027-01-02T07:24:22Z"
   },
   {
-   "what": "New main menu and loadout page",
-   "when": "2027-01-02T01:03:43Z"
+   "what": "Real razor wire",
+   "when": "2027-01-02T07:24:22Z"
   },
   {
-   "what": "Volume slider that works at once",
-   "when": "2027-01-02T01:03:43Z"
+   "what": "Real 3D sound for headphones",
+   "when": "2027-01-02T07:24:22Z"
   },
   {
-   "what": "Brute charges you can survive",
-   "when": "2027-01-02T01:03:43Z"
+   "what": "A chainsaw that bites and shakes",
+   "when": "2027-01-02T07:24:22Z"
   },
   {
-   "what": "Boomstick: a stronger double-barrel gun with glowing shot",
-   "when": "2027-01-02T01:03:43Z"
+   "what": "C4 and dynamite satchels",
+   "when": "2027-01-02T07:24:22Z"
   }
  ],
  "took": {
