@@ -1,31 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-02T07:16:29Z",
- "next": {
-  "version": "v0.26.0",
-  "steps": [
-   {
-    "name": "Changes"
-   },
-   {
-    "name": "Compile",
-    "took": 320
-   },
-   {
-    "name": "Test",
-    "took": 340
-   },
-   {
-    "name": "Package",
-    "took": 11
-   },
-   {
-    "name": "Upload"
-   }
-  ],
-  "step": 4,
-  "since": "2027-01-02T07:16:29Z"
- },
+ "updated": "2027-01-02T07:20:25Z",
  "now": [
   "A hint that shows how to throw a melee weapon",
   "Knife slash on its own key",
@@ -46,6 +21,10 @@
  ],
  "done": [
   {
+   "what": "v0.26.0 is out",
+   "when": "2027-01-02T07:20:25Z"
+  },
+  {
    "what": "Finer blood close to your eyes",
    "when": "2027-01-02T01:03:43Z"
   },
@@ -64,10 +43,6 @@
   {
    "what": "Boomstick: a stronger double-barrel gun with glowing shot",
    "when": "2027-01-02T01:03:43Z"
-  },
-  {
-   "what": "Uppercuts that send zombies flying, and natural blood splashes",
-   "when": "2027-01-01T22:14:08Z"
   }
  ],
  "took": {
@@ -95,7 +70,8 @@
    3,
    5,
    3,
-   5
+   5,
+   4
   ]
  }
 }
