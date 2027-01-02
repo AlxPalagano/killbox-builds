@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T22:38:16Z",
+ "updated": "2027-01-02T01:03:43Z",
  "next": {
   "version": "v0.26.0",
   "steps": [
@@ -24,11 +24,6 @@
   "since": "2027-01-01T20:04:49Z"
  },
  "now": [
-  "Boomstick: a stronger double-barrel gun with glowing shot",
-  "Brute charges you can survive",
-  "Volume slider that works at once",
-  "New main menu and loadout page",
-  "Finer blood close to your eyes",
   "A hint that shows how to throw a melee weapon"
  ],
  "later": [
@@ -41,28 +36,28 @@
  ],
  "done": [
   {
+   "what": "Finer blood close to your eyes",
+   "when": "2027-01-02T01:03:43Z"
+  },
+  {
+   "what": "New main menu and loadout page",
+   "when": "2027-01-02T01:03:43Z"
+  },
+  {
+   "what": "Volume slider that works at once",
+   "when": "2027-01-02T01:03:43Z"
+  },
+  {
+   "what": "Brute charges you can survive",
+   "when": "2027-01-02T01:03:43Z"
+  },
+  {
+   "what": "Boomstick: a stronger double-barrel gun with glowing shot",
+   "when": "2027-01-02T01:03:43Z"
+  },
+  {
    "what": "Uppercuts that send zombies flying, and natural blood splashes",
    "when": "2027-01-01T22:14:08Z"
-  },
-  {
-   "what": "Crater hole",
-   "when": "2027-01-01T21:40:39Z"
-  },
-  {
-   "what": "Zombies made of voxels",
-   "when": "2027-01-01T21:40:39Z"
-  },
-  {
-   "what": "Kick, equipment and footstep sounds",
-   "when": "2027-01-01T21:40:39Z"
-  },
-  {
-   "what": "Light skin on the soldier's arms",
-   "when": "2027-01-01T21:40:39Z"
-  },
-  {
-   "what": "The feathered soldier's new look",
-   "when": "2027-01-01T21:40:39Z"
   }
  ],
  "took": {
