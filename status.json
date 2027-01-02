@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-02T11:01:53Z",
+ "updated": "2027-01-02T11:47:14Z",
  "next": {
   "version": "v0.28.0",
   "steps": [
@@ -24,11 +24,7 @@
   "since": "2027-01-02T10:56:54Z"
  },
  "now": [
-  "Fixes from the newest playtest",
-  "Finer snow on the castle's battlements",
-  "Razor wire you can still see from far away",
-  "A support plane you can make out in the sky",
-  "Warning signs over your own minefield"
+  "Fixes from the newest playtest"
  ],
  "later": [
   "Small savings for the processor",
@@ -38,27 +34,27 @@
  ],
  "done": [
   {
+   "what": "Warning signs over your own minefield",
+   "when": "2027-01-02T11:47:14Z"
+  },
+  {
+   "what": "A support plane you can make out in the sky",
+   "when": "2027-01-02T11:47:14Z"
+  },
+  {
+   "what": "Razor wire you can still see from far away",
+   "when": "2027-01-02T11:47:14Z"
+  },
+  {
+   "what": "Finer snow on the castle's battlements",
+   "when": "2027-01-02T11:47:14Z"
+  },
+  {
    "what": "v0.27.0 is out",
    "when": "2027-01-02T10:56:28Z"
   },
   {
    "what": "Snow on soldiers and zombies",
-   "when": "2027-01-02T07:24:22Z"
-  },
-  {
-   "what": "A Russian soldier to choose",
-   "when": "2027-01-02T07:24:22Z"
-  },
-  {
-   "what": "Real razor wire",
-   "when": "2027-01-02T07:24:22Z"
-  },
-  {
-   "what": "Real 3D sound for headphones",
-   "when": "2027-01-02T07:24:22Z"
-  },
-  {
-   "what": "A chainsaw that bites and shakes",
    "when": "2027-01-02T07:24:22Z"
   }
  ],
