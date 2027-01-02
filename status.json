@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-02T10:36:40Z",
+ "updated": "2027-01-02T10:52:11Z",
  "next": {
   "version": "v0.27.0",
   "steps": [
@@ -15,14 +15,15 @@
     "name": "Test"
    },
    {
-    "name": "Package"
+    "name": "Package",
+    "took": 16
    },
    {
     "name": "Upload"
    }
   ],
-  "step": 3,
-  "since": "2027-01-02T10:36:40Z"
+  "step": 4,
+  "since": "2027-01-02T10:52:11Z"
  },
  "now": [
   "Fixes from the newest playtest"
@@ -70,11 +71,11 @@
    320
   ],
   "Package": [
-   9,
    8,
    15,
    21,
-   11
+   11,
+   16
   ],
   "Test": [
    121,
