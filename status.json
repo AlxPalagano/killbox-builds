@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-02T01:03:43Z",
+ "updated": "2027-01-02T01:03:56Z",
  "next": {
   "version": "v0.26.0",
   "steps": [
@@ -24,15 +24,22 @@
   "since": "2027-01-01T20:04:49Z"
  },
  "now": [
-  "A hint that shows how to throw a melee weapon"
+  "A hint that shows how to throw a melee weapon",
+  "Knife slash on its own key",
+  "Castle banners removed",
+  "Smoother falling castle bridges",
+  "New lettering in all menus",
+  "Soldier's camouflage is back"
  ],
  "later": [
   "Small savings for the processor",
   "Less waiting for physics",
-  "Smoother falling castle bridges",
   "NVIDIA DLSS: more frames on GeForce RTX cards, off until you choose it",
   "Straighter snow edges",
-  "Castle banners removed"
+  "C4 and dynamite satchels",
+  "A chainsaw that bites and shakes",
+  "Real 3D sound for headphones",
+  "Steadier charging brute"
  ],
  "done": [
   {
