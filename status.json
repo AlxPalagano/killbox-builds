@@ -1,30 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-02T10:52:11Z",
- "next": {
-  "version": "v0.27.0",
-  "steps": [
-   {
-    "name": "Changes",
-    "took": 192
-   },
-   {
-    "name": "Compile"
-   },
-   {
-    "name": "Test"
-   },
-   {
-    "name": "Package",
-    "took": 16
-   },
-   {
-    "name": "Upload"
-   }
-  ],
-  "step": 4,
-  "since": "2027-01-02T10:52:11Z"
- },
+ "updated": "2027-01-02T10:56:28Z",
  "now": [
   "Fixes from the newest playtest"
  ],
@@ -35,6 +11,10 @@
   "Steadier charging brute"
  ],
  "done": [
+  {
+   "what": "v0.27.0 is out",
+   "when": "2027-01-02T10:56:28Z"
+  },
   {
    "what": "Snow on soldiers and zombies",
    "when": "2027-01-02T07:24:22Z"
@@ -53,10 +33,6 @@
   },
   {
    "what": "A chainsaw that bites and shakes",
-   "when": "2027-01-02T07:24:22Z"
-  },
-  {
-   "what": "C4 and dynamite satchels",
    "when": "2027-01-02T07:24:22Z"
   }
  ],
@@ -83,10 +59,10 @@
    340
   ],
   "Upload": [
-   3,
    5,
    3,
    5,
+   4,
    4
   ]
  }
