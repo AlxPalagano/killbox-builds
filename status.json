@@ -1,8 +1,32 @@
 {
  "format": 1,
- "updated": "2027-01-02T10:56:28Z",
+ "updated": "2027-01-02T10:56:54Z",
+ "next": {
+  "version": "v0.28.0",
+  "steps": [
+   {
+    "name": "Changes"
+   },
+   {
+    "name": "Compile"
+   },
+   {
+    "name": "Test"
+   },
+   {
+    "name": "Package"
+   },
+   {
+    "name": "Upload"
+   }
+  ],
+  "step": 0,
+  "since": "2027-01-02T10:56:54Z"
+ },
  "now": [
-  "Fixes from the newest playtest"
+  "Fixes from the newest playtest",
+  "Finer snow on the castle's battlements",
+  "Razor wire you can still see from far away"
  ],
  "later": [
   "Small savings for the processor",
