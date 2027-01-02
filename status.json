@@ -1,11 +1,12 @@
 {
  "format": 1,
- "updated": "2027-01-02T07:24:28Z",
+ "updated": "2027-01-02T10:36:40Z",
  "next": {
   "version": "v0.27.0",
   "steps": [
    {
-    "name": "Changes"
+    "name": "Changes",
+    "took": 192
    },
    {
     "name": "Compile"
@@ -20,8 +21,8 @@
     "name": "Upload"
    }
   ],
-  "step": 0,
-  "since": "2027-01-02T07:24:28Z"
+  "step": 3,
+  "since": "2027-01-02T10:36:40Z"
  },
  "now": [
   "Fixes from the newest playtest"
@@ -60,7 +61,8 @@
  ],
  "took": {
   "Changes": [
-   34
+   34,
+   192
   ],
   "Compile": [
    56,
