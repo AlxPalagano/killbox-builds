@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-02T10:56:54Z",
+ "updated": "2027-01-02T11:01:53Z",
  "next": {
   "version": "v0.28.0",
   "steps": [
@@ -26,7 +26,9 @@
  "now": [
   "Fixes from the newest playtest",
   "Finer snow on the castle's battlements",
-  "Razor wire you can still see from far away"
+  "Razor wire you can still see from far away",
+  "A support plane you can make out in the sky",
+  "Warning signs over your own minefield"
  ],
  "later": [
   "Small savings for the processor",
